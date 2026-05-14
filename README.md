@@ -4,7 +4,7 @@
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 <a href="https://cla-assistant.io/ParthProLegend/reddit-userbot-praw-basic"><img src="https://cla-assistant.io/readme/badge/ParthProLegend/reddit-userbot-praw-basic" alt="CLA assistant" /></a>
 
-### ```⚠️ Project is in Alpha phase so bugs and functionality limitations are there.```
+### ```⚠️ Project may have bugs and functionality limitations are there. Work has been started in favour of a better project using agent. (will share further details soon)```
 #### ```I have worked hard to fix the ones I found but still feel free to raise any issues. All contributions are welcome.```
 
 This project is a Reddit userbot built using the Python Reddit API Wrapper (PRAW). The bot is designed to interact with Reddit by upvoting and replying to comments in a specific subreddit. It demonstrates basic usage of the PRAW library and serves as a starting point for building more advanced Reddit bots.
